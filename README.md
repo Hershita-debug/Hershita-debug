@@ -12,7 +12,7 @@
 
 🎓 Computer Science & Engineering student navigating the chaos of code, deadlines, and debugging at 2 AM.
 
-💡 Started with **C**, leveled up through **C++**, currently deep-diving into **Java** & **JavaScript**.
+💡 Started with **C**, leveled up through **JavaScript**, currently deep-diving into **Python** & **Machine Learning**.
 
 🚀 Always curious, always exploring — the tech world is too big to stay in one lane.
 
